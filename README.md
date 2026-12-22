@@ -1,1 +1,1 @@
-<meta name="yandex-verification" content="e183ae652253a4b1" />
+<meta name="google-site-verification" content="TTRb67lxq1zCaQkm2vs8dF7asi0CjYVNUt0zypfBBPY" />
