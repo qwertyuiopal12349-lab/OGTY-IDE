@@ -7,6 +7,10 @@
   <title>Ваш сайт</title>
 </head>
 
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N7VK2KLJ"></script> <script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); 
-  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N3ZX5Q3Q"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </html>
